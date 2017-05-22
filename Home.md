@@ -10,6 +10,6 @@ This GitHub repository consists of a folder of FSH source codes ("FSH/scripts/")
 
 2. Due to the limited storage space within this repository, the image files of the two test example folders were not uploaded here but can be downloaded at external web links. Please follow the instruction notes within each test example folder here to download and process the sample images. 
 
-3. The above picture on this homepage illustrates the final mosaic map of FSH by processing the image data contained in the test example folders using the FSH software.
+3. The above picture on this homepage illustrates the final mosaic map of FSH over Google Earth by processing the image data contained in the test example folders using the FSH software.
 
 This software is simple to use and efficient in creating the FSH mosaic maps because once the InSAR data are pre-processed by ROI_PAC/ISCE and organized as detailed in the manual and the test example folders, **_only two command lines are involved to automatically perform the forest height inversion and mosaicking task (one command for FSH inversion and the other one for FSH mosaicking)_**.
