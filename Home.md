@@ -4,7 +4,7 @@
 
 This Forest Stand Height (FSH) Python software performs the automated forest height inversion and mosaicking from spaceborne repeat-pass L-band HV-pol InSAR correlation magnitude data (e.g. JAXA’s ALOS-1/2, and the future NASA-ISRO’s NISAR) that have been pre-processed by JPL’s ROI_PAC and/or ISCE programs.
 
-This GitHub repository consists of a folder of FSH source codes ("FSH/scripts/"), a user's manual ("FSH/README.md"), a license file ("FSH/LICENSE"), three test example folders with one for ROI_PAC products ("FSH/test_example_ROIPAC/"), the one for ISCE insarApp products ("FSH/test_example_ISCE_insarApp/") and the one for ISCE stripmapApp products ("FSH/test_example_ISCE_stripmapApp/"), as well as an illustration of the sample FSH mosaic map ("FSH/preview.jpg").
+This GitHub repository consists of a folder of FSH source codes ("FSH/scripts/"), a user's manual ("FSH/README.md"), a license file ("FSH/LICENSE"), three test example folders with one for ROI_PAC products ("FSH/test_example_ROIPAC/"), one for ISCE's insarApp products ("FSH/test_example_ISCE_insarApp/") and one for ISCE's stripmapApp products ("FSH/test_example_ISCE_stripmapApp/"), as well as an illustration of the sample FSH mosaic map ("FSH/preview.jpg").
 
 The current version of the software can handle both ALOS-1 (processed by ROI_PAC or ISCE), ALOS-2 (processed by ISCE) data, as well as the future NISAR data (as long as pre-processed using ISCE).
 
